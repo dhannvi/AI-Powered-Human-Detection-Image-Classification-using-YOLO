@@ -1,0 +1,82 @@
+{
+    "b7260151184a09d874d7387c9fcfcbeed5e2821ba5224d27ca865c7db7f3b74a": {
+        "original_name": "34806848.jpg",
+        "people_count": 1,
+        "destination": "output_images\\1_people\\34806848_b7260151184a.jpg"
+    },
+    "bdbde5dde680449d3ca1b5aab8d8b8e4850af8b7fc4161a1db0ce059b2ef5d67": {
+        "original_name": "me 11.jpg",
+        "people_count": 1,
+        "destination": "output_images\\1_people\\me_11_bdbde5dde680.jpg"
+    },
+    "565e0ad9426aba1b8cf099f2148e8213f93073db536a04cef59ad643c1269f5c": {
+        "original_name": "images.jpg",
+        "people_count": 2,
+        "destination": "output_images\\2_people\\images_565e0ad9426a.jpg"
+    },
+    "3dd3504a62eb2bdb7bdb8cc78ec99b3bf749128524a22e418946fe2a74ad9251": {
+        "original_name": "download.jpg",
+        "people_count": 4,
+        "destination": "output_images\\4_people\\download_3dd3504a62eb.jpg"
+    },
+    "73631918f91c259356c96904f66aecefae6c1bcace0450fa2d94c17dc3c5b450": {
+        "original_name": "images.jpg",
+        "people_count": 1,
+        "destination": "output_images\\1_people\\images_73631918f91c.jpg"
+    },
+    "68c10dd1d1a97df39f843e235ed99e647d6caebb8dfa586c764498c0d085783a": {
+        "original_name": "image-5.jpg",
+        "people_count": 6,
+        "destination": "output_images\\6_people\\image-5_68c10dd1d1a9.jpg"
+    },
+    "b38b98c2608409800cd1847f0f383a72a7bc32694ae17cebb1c945546eac03e2": {
+        "original_name": "image-4.jpg",
+        "people_count": 2,
+        "destination": "output_images\\2_people\\image-4_b38b98c26084.jpg"
+    },
+    "938f8b5ac3375bea9404055f30cc2a4b912d16aa314b0497c7c2bfa355139747": {
+        "original_name": "image-3.jpg",
+        "people_count": 2,
+        "destination": "output_images\\2_people\\image-3_938f8b5ac337.jpg"
+    },
+    "da086a602dabb3bf8b5a377f55260deab68e61df44394974e5426b123360437f": {
+        "original_name": "image-2.jpg",
+        "people_count": 1,
+        "destination": "output_images\\1_people\\image-2_da086a602dab.jpg"
+    },
+    "4d72cc90b577d643bda0b85cdba73932f375091c17a2ccce85d95b88d679037f": {
+        "original_name": "image-1.jpg",
+        "people_count": 1,
+        "destination": "output_images\\1_people\\image-1_4d72cc90b577.jpg"
+    },
+    "2f4046d2164ea79173a67c5a9d59a4f7593c0065b8d21625916f064c705a2bf5": {
+        "original_name": "images.jpg",
+        "people_count": 4,
+        "destination": "output_images\\4_people\\images_2f4046d2164e.jpg"
+    },
+    "180bb92494b384804e28dfeb4a48c909d834db9da4931318a4e9ac503188e7f4": {
+        "original_name": "images.jpg",
+        "people_count": 5,
+        "destination": "output_images\\5_people\\images_180bb92494b3.jpg"
+    },
+    "e93416ea08eb10e5d7a8d812f24d01de735e9ece76784d11091ee1d5a617c418": {
+        "original_name": "download.jpg",
+        "people_count": 5,
+        "destination": "output_images\\5_people\\download_e93416ea08eb.jpg"
+    },
+    "51548c6b1463944fe19ba47f001bec5b3f28f313f1800b06419efd9849c40604": {
+        "original_name": "download.jpg",
+        "people_count": 3,
+        "destination": "output_images\\3_people\\download_51548c6b1463.jpg"
+    },
+    "facd3b1189432f3984790c4fb83036fdcf141d86de32f2da3598c93032d74fc3": {
+        "original_name": "download.jpg",
+        "people_count": 4,
+        "destination": "output_images\\4_people\\download_facd3b118943.jpg"
+    },
+    "6379248a08be405b99f3d0b63e2bc5fea1477a87cb554d0a164fbfb24e24cc9c": {
+        "original_name": "download.jpg",
+        "people_count": 7,
+        "destination": "output_images\\7_people\\download_6379248a08be.jpg"
+    }
+}
